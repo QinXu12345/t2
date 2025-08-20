@@ -1,0 +1,8 @@
+*.xlsx
+*.csv
+*.png
+*.h5
+data
+model
+scvi
+vae_all
